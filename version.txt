@@ -6,3 +6,5 @@ Push your commit to github (to the main branch)
 Now update version.txt to:
 v1.0.1
 ommit the change and push it to github.
+v1.0.2
+Project Complete
