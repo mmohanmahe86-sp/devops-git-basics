@@ -1,0 +1,8 @@
+v1.0.0 
+ 
+Stage and commit both files
+Connect your local repository to the remote github repository
+Push your commit to github (to the main branch)
+Now update version.txt to:
+v1.0.1
+ommit the change and push it to github.
